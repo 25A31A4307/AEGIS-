@@ -1,0 +1,6 @@
+{
+  "name": "AEGIS",
+  "description": "Autonomous AI-Powered Predictive Incident Response and Intelligence System. Detect, investigate, predict, simulate, respond, and learn from security events with explainable multi-agent analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
